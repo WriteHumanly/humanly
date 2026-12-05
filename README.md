@@ -1,5 +1,10 @@
 <p align="center">
-  <a href="https://writehumanly.net/"><img src="artifacts/images/humanly-wordmark.png" alt="Humanly" width="360"></a>
+  <a href="https://writehumanly.net/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="artifacts/images/humanly-wordmark-dark.svg">
+      <img src="artifacts/images/humanly-wordmark-light.svg" alt="Humanly" width="360">
+    </picture>
+  </a>
 </p>
 
 <p align="center"><strong>A configurable, traceable workspace for human–AI collaborative writing.</strong></p>
