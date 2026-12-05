@@ -6,6 +6,10 @@ A small collection of product screenshots, the homepage demo, and an animated wr
 
 | Artifact | What it shows |
 | --- | --- |
+| [Process evidence](demos/process-evidence.webp) | An AI-detector verdict beside Humanly's scrolling, fine-grained writing activity. |
+| [Six editor templates](../README.md#write-on-your-terms) | Google Docs, Notion, Medium, HackMD, Google Forms, and OpenReview. |
+| [Certificate tour](demos/certificate.gif) | Overview, Statistics, Replay, Logs, and Credentials. |
+| [Share a writing card](demos/sharing.gif) | The Share entry point and native animated card replay. |
 | [Homepage demo](demos/homepage.gif) | The complete native writing-to-sharing animation with its original painting background. |
 | [Homepage still](images/homepage-hero.webp) | A still frame of the native homepage demo. |
 | [Environment setup](images/setup.webp) | The AI-policy controls at readable scale. |
@@ -28,6 +32,6 @@ The reference paper shown in the review workspace is [Attention Is All You Need]
 
 [![The Last Train animated writing card](demos/the-last-train.gif)](the-last-train.md)
 
-The screenshots retain their original high-resolution dimensions. Open an image to inspect the interface at full size. The homepage GIF is 2600 × 1440, runs at 25 frames per second, and loops in about 42 seconds. It retains the complete original composition. The writing-card GIF is 1200 × 780, runs at 25 frames per second, and loops in about 18 seconds. Its text is included in the [story page](the-last-train.md).
+Open an image to inspect the interface at full size. Editor screenshots are 2880 × 2000. The process-evidence animation, certificate GIF, and sharing GIF are 2600 × 1440 at 25 frames per second, with 20-, 12-, and 16-second loops respectively. The complete homepage demo retains its original composition and runs for about 42 seconds. The standalone writing-card GIF is 1200 × 780 at 25 frames per second and loops in about 18 seconds; its text is included in the [story page](the-last-train.md).
 
 These assets document the current Humanly Cloud experience; availability may differ from the release currently served to your workspace. The pencil and product imagery are Humanly brand materials; see [repository rights](../LICENSE.md).
