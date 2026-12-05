@@ -1,0 +1,33 @@
+name: Report a bug
+description: Tell us what went wrong in Humanly.
+title: "[Bug] "
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where did this happen?
+      options:
+        - Quick Write
+        - Dashboard — Writer
+        - Dashboard — Publisher
+        - Certificate or sharing card
+        - Website or documentation
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: What happened, and how can we reproduce it?
+      description: Include the expected result and what happened instead.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Browser and device
+      placeholder: e.g. Safari on iPhone, Chrome on macOS
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Screenshot or additional context
+      description: Optional. Remove private writing, email addresses, API keys, and access codes before uploading.

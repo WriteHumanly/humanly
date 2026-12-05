@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Humanly handbook
+    url: https://github.com/WriteHumanly/Humanly/blob/main/handbook/README.md
+    about: Learn how to use the workspace, AI settings, certificates, and tasks.
+  - name: Account help and private reports
+    url: mailto:support@writehumanly.net
+    about: Contact the Humanly team privately.
+  - name: OpenHumanly
+    url: https://github.com/WriteHumanly/OpenHumanly/issues
+    about: Report issues about the separate self-hosted open-source project.

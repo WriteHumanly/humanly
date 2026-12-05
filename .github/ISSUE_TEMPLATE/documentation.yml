@@ -1,0 +1,16 @@
+name: Improve documentation
+description: Help improve the handbook, recipes, or examples.
+title: "[Docs] "
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Page or guide
+      description: Link to the relevant page, if there is one.
+  - type: textarea
+    id: improvement
+    attributes:
+      label: What should be clearer?
+      description: Describe the missing or confusing information and your suggested improvement.
+    validations:
+      required: true
