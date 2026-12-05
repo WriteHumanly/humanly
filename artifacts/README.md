@@ -6,6 +6,9 @@ A small collection of product screenshots and an animated writing card. These ar
 
 | Artifact | What it shows |
 | --- | --- |
+| [Homepage main visual](images/homepage-hero.webp) | The native homepage demo with its painting background. |
+| [Environment setup](images/setup.webp) | The AI-policy controls at readable scale. |
+| [Certificate statistics](images/certificate.jpg) | Final composition and process input in the certificate. |
 | [Writing workspace](images/workspace.webp) | A Google Docs-style draft beside Agent Chat. |
 | [Paper review workspace](images/peer-review.webp) | A structured review with its reference paper open. |
 | [The Last Train](the-last-train.md) | A 100-word story and its animated sharing card. |
