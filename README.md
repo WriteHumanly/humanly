@@ -16,7 +16,7 @@
   <a href="https://writehumanly.net/research">Research</a>
 </p>
 
-[![Humanly homepage demo: the writing workspace and AI assistant against its painting background](artifacts/images/homepage-hero.webp)](https://writehumanly.net/)
+[![Humanly homepage demo: writing, AI assistance, activity log, certificate, and sharing against the original painting background](artifacts/demos/homepage.gif)](https://raw.githubusercontent.com/WriteHumanly/Humanly/main/artifacts/demos/homepage.gif)
 
 ## Write on your terms
 
