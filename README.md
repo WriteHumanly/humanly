@@ -2,7 +2,7 @@
   <a href="https://writehumanly.net/">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="artifacts/images/humanly-wordmark-dark.svg">
-      <img src="artifacts/images/humanly-wordmark-light.svg" alt="Humanly" width="360">
+      <img src="artifacts/images/humanly-wordmark-light.svg" alt="Humanly" width="240">
     </picture>
   </a>
 </p>
